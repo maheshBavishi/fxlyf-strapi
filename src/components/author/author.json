@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_author_authors",
+  "info": {
+    "displayName": "Author"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "authorProfile": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "biography": {
+      "type": "text"
+    },
+    "autherPosition": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
